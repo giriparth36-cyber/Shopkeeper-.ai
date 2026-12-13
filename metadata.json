@@ -1,0 +1,6 @@
+{
+  "name": "StockSmart AI",
+  "description": "Local-first inventory, billing, Khata (Udhaar), and profit management PWA built for shopkeepers.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
